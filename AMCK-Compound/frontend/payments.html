@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Rent &amp; Payments | AMCK Compound</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="payments">
+  <header id="navbar" class="navbar"></header>
+  <main class="container">
+   <section class="page-head">
+    <div>
+     <h1>Rent &amp; Payments</h1>
+     <p class="muted">Set rent amounts and due dates, and record payments for occupied units.</p>
+    </div>
+   </section>
+   <section class="card">
+    <div class="toolbar">
+     <input type="search" id="payment-search" placeholder="Search unit or tenant" aria-label="Search occupied units">
+     <select id="payment-filter" aria-label="Filter by payment status">
+       <option value="all">All statuses</option>
+       <option value="paid">Paid</option>
+       <option value="pending">Pending</option>
+       <option value="overdue">Overdue</option>
+     </select>
+    </div>
+    <div id="payments-list"></div>
+   </section>
+  </main>
+  <footer class="footer">AMCK Compound &middot; Apartment Management System</footer>
+  <script src="assets/js/env.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

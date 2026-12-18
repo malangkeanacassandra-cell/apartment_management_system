@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Dashboard | AMCK Compound</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="dashboard">
+ <header id="navbar" class="navbar"></header>
+ <main class="container">
+  <section class="page-head">
+    <div>
+      <h1>Dashboard</h1>
+      <div class="month-switch" id="dashboard-subtitle"></div>
+    </div>
+  </section>
+  <section class="stats-grid" id="stats-grid" aria-label="Summary"></section>
+  <section class="card">
+    <div class="section-head">
+      <h2 class="section-title">Units with Unpaid Balance</h2>
+      <p class="muted" id="unpaid-total"></p>
+    </div>
+    <div id="unpaid-list"></div>
+  </section>
+ </main>
+ <footer class="footer">AMCK Compound &middot; Apartment Management System</footer>
+ <script src="assets/js/env.js"></script>
+ <script src="assets/js/config.js"></script>
+ <script src="assets/js/api.js"></script>
+ <script src="assets/js/script.js"></script>
+</body>
+</html>

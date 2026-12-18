@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Units | AMCK Compound</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="units">
+  <header id="navbar" class="navbar"></header>
+  <main class="container">
+   <section class="page-head">
+    <div>
+     <h1>Units</h1>
+     <p class="muted">Manage apartment units, occupancy and rent payments.</p>
+    </div>
+    <button type="button" class="btn btn-primary" id="add-unit">+ Add Unit</button>
+   </section>
+   <section class="card">
+    <div class="toolbar">
+     <input type="search" id="unit-search" placeholder="Search unit or tenant" aria-label="Search units">
+     <select id="unit-filter" aria-label="Filter units">
+       <option value="all">All units</option>
+       <option value="occupied">Occupied</option>
+       <option value="vacant">Vacant</option>
+       <option value="paid">Paid</option>
+       <option value="pending">Pending</option>
+       <option value="overdue">Overdue</option>
+     </select>
+     <button type="button" class="btn btn-danger" id="bulk-delete" disabled>Delete Selected</button>
+    </div>
+    <div id="units-list"></div>
+   </section>
+  </main>
+  <footer class="footer">AMCK Compound &middot; Apartment Management System</footer>
+  <script src="assets/js/env.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
